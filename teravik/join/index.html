@@ -1,0 +1,31 @@
+<!doctype html>
+<!-- Fallback page for https://www.kiranbagul.com/teravik/join#v1.<payload>. It runs only in the browser: the
+     #fragment with the group key is read by this script and never sent to the server. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Join a group trek on Teravik</title>
+<style>
+  body { margin: 0; font: 16px/1.5 system-ui, sans-serif; background: #0b1016; color: #f2f5f8; display: grid; min-height: 100vh; place-items: center; }
+  main { max-width: 26rem; padding: 2rem 1.5rem; text-align: center; }
+  a.button { display: block; margin: .75rem 0; padding: 1rem; border-radius: 999px; background: #ff8a5b; color: #1a0e08; font-weight: 700; text-decoration: none; }
+  a.quiet { background: transparent; color: #5ec8d8; border: 1.5px solid #5ec8d8; }
+  p { color: #9aa7b4; }
+</style>
+</head>
+<body>
+<main>
+  <h1>You're invited to a group trek</h1>
+  <p>Open this link on a phone with Teravik installed to join. The group key stays on your phone.</p>
+  <a class="button" id="open" href="#">Open in Teravik</a>
+  <a class="button quiet" href="https://play.google.com/store/apps/details?id=com.bluestreaklabs.teravik">Get Teravik on Google Play</a>
+</main>
+<script>
+  // Android: an intent link opens the installed app with the full URL, fragment included.
+  var link = "intent://www.kiranbagul.com/teravik/join" + location.hash +
+    "#Intent;scheme=https;package=com.bluestreaklabs.teravik;end";
+  document.getElementById("open").href = link;
+</script>
+</body>
+</html>

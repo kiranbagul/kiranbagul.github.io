@@ -1,0 +1,16 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.bluestreaklabs.teravik",
+      "sha256_cert_fingerprints": [
+        "C2:F9:19:B8:BC:26:39:71:3C:7E:0A:11:37:A8:47:9C:5C:FD:08:7A:DF:72:A9:3C:A9:B3:C0:F2:C6:87:D8:D4",
+        "82:84:B2:39:42:57:68:17:56:09:CD:72:14:0D:FD:2B:51:B6:A2:54:D7:2D:8B:1C:0B:F9:4E:E5:A9:6E:0B:AB",
+        "4E:53:4E:CA:47:E2:94:A7:46:3B:74:15:9B:62:56:E2:D7:2F:EC:53:52:6F:54:62:9F:3C:BD:6C:9A:ED:E9:7D"
+      ]
+    }
+  }
+]
